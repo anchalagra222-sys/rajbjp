@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: rgb(231, 71, 218);
+            font-family: Arial, sans-serif;
+            margin: 10px;
+            padding: 10px;
+        }
+        .container{
+            max-width: 500px;
+            height: auto;
+            background: white;
+            padding: 25px;
+            margin: 25px auto;
+            display: flex;
+            border-radius: 10px;
+            box-shadow: 0px 4px 12px Rgba(0 0, 0,0.1);
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        label{
+            align-items: center;
+            font-weight: bold;
+            margin-top: 15px;
+            display: block;
+            color: #222;
+        }
+        input, select,textarea{
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+        .gender{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 8px;
+        }
+        textarea{
+            height: 80px;
+        }
+       
+        button{
+            margin-top: 900px;
+            align-items: center;
+            width: 100%;
+            padding: 12px;
+            background: #22a746;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button :hover{
+            background: #1c8c3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form id="AdmissionForm">
+        <h2>Computer Class Admission Form</h2>
+       <label> Full Name</label><input type="text" id="Full Name" placeholder="Enter full Name*" required>
+        <label> Father's Name</label> <input type="text" id="Full Name" placeholder="Enter father's Name*" required>
+         <label> Date of Birth</label><input type="date" class="dob" required>
+         <label>Gender</label>
+         <div class="gender">
+         <input type="radio" value="Gender"> Male
+        <input type="radio" value="Gender"> Female
+        <input type="radio" value="Gender"> other
+        </div>
+         <label>Mobile Number</label> <input type="tel" id="Phone" placeholder="Enter mobile number" required>
+         <label>Email Address</label> <input type="email" id="Email Address" placeholder="Enter email address">
+         <label>Select Course</label><select id="course" required>
+                <option value="">Select any course</option>
+                <option value="">CCC</option>
+                <option value="">ADCA</option>
+                <option value="">Basic Computer</option>
+                <option value="">Tally</option>
+                <option value="">O Level</option>
+                <option value="">DCA</option>
+            </select>
+        <label>Address</label> <textarea id="address" placeholder="Enter full address"></textarea>
+        </form>
+        <button type="submit">Submit Form</button>
+
+    </div>
+</body>
+<script>
+ document.getElementById("admissionForm").addEventListener("submit",function(e)){
+    e.preventListene
+ }
+</script>
+</html>
